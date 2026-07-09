@@ -17,7 +17,7 @@ Thistle is a high inroll layout that uses magic to achieve extremely low SFBs, S
 
 Note: "Magic" is used as a catch-all term for any context-dependent output.
 
-You can try it [here](https://keyboard-layout-try-out.pages.dev/?l0r0=q+w+e+r+t++y+u+i+o+p&l0r1=a+s+d+f+g++h+j+k+l+%3B+%27&l0r2=z+x+c+v+b++n+m+%2C+.+%2F&l1r0=p+g+c+d+v++%27+%5E+u+o+j&l1r1=l+s+t+h+y++x+n+e+a+i+%3F&l1r2=b+f+w+m+k++z+r+%2C+.&z=z) (without magic). Select your layout (or input your own), then scroll down and click "convert words", then "type words".
+You can try it [here](https://keyboard-layout-try-out.pages.dev/?l0r0=q+w+e+r+t++y+u+i+o+p&l0r1=a+s+d+f+g++h+j+k+l+%3B+%27&l0r2=z+x+c+v+b++n+m+%2C+.+%2F&l1r0=p+g+c+d+v++z+%27+u+o+j&l1r1=l+s+t+h+y++%5E+n+e+a+i+%3F&l1r2=b+f+w+m+k++x+r+%2C+.&z=z) (without magic). Select your layout (or input your own), then scroll down and click "convert words", then "type words".
 
 ## Table of Contents
 - [Glossary](glossary.md)
