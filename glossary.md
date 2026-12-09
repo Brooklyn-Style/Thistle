@@ -2,13 +2,13 @@
   
 - <ins>Bigram:</ins> Two back to back characters.
 
-- <ins>Spacegram:</ins> A bigram involving the `Space` key. *E.g. E␣ or ␣T*
+  - <ins>Spacegram:</ins> A bigram involving the `Space` key. *E.g. E␣ or ␣T*
 
 - <ins>Trigram:</ins> Three back to back characters.
 
-- <ins>Same Finger Bigram (SFB):</ins> A bigram that's typed with the same finger. *E.g. `DE` on Qwerty*
+- <ins>Same Finger Bigram (SFB):</ins> A bigram that's typed with the same finger. *E.g. `DE` on QWERTY*
 
-  - <ins>Same Finger Skipgram (SFS):</ins> A bigram that's typed with the same finger but separated by 1 or more letters. *E.g. `D_E`*
+  - <ins>Same Finger Skipgram (SFS):</ins> A bigram that's typed with the same finger but separated by one or more characters. *E.g. `D_E`*
 
 -  <ins>Lateral Stretch Bigram (LSB):</ins> A bigram that's typed with adjacent fingers, with one stretching laterally. *E.g. `HI` and `'L`*
 
@@ -20,15 +20,15 @@
 
   - <ins>Outroll:</ins> A roll where the two keys pressed by the same hand go towards the pinky finger. *E.g. `NOT`*
 
-  - <ins>3Roll/Onehand:</ins> A one-handed, three key roll that goes in one direction. *E.g. `SET`*
+  - <ins>3roll/One-hand:</ins> A one-handed, three key roll that goes in one direction. *E.g. `SET`*
 
-  - <ins>Redirect:</ins> A onehand that changes directions. *E.g. `SAT`. `SA` is outward, `AT` is inward*
+  - <ins>Redirect:</ins> A 3roll that changes directions. *E.g. `SAT`. `SA` is outward, `AT` is inward*
 
     - <ins>Bad Redirect:</ins> A redirect that does *not* involve the index finger. *E.g. `SAD`*
   
 - <ins>Alternate:</ins> A trigram that switches hands for each key. *E.g. `AND`*
 
-- <ins>Alt Fingering:</ins> Pressing a key with a different finger than what the touch typing method intends to avoid a SFB. *E.g. `RG` being pressed with the middle and index fingers instead of just the index*
+- <ins>Alt Fingering:</ins> Pressing a key with a different finger than what the touch typing method intends to avoid an SFB. *E.g. `RG` being pressed with the middle and index fingers instead of just the index*
 
 - <ins>Repeat Key:</ins> A key that repeats the last pressed key. *E.g. `L@` → `LL`* (Double letters make up 2.5% of all bigrams)
 
