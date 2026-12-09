@@ -1,8 +1,10 @@
 # Glossary
   
-- <ins>Bigram:</ins> Two letters that are back to back in a word.
+- <ins>Bigram:</ins> Two back to back characters.
 
-- <ins>Trigram:</ins> Three letters that are back to back in a word.
+- <ins>Spacegram:</ins> A bigram involving the `Space` key. *E.g. E␣ or ␣T*
+
+- <ins>Trigram:</ins> Three back to back characters.
 
 - <ins>Same Finger Bigram (SFB):</ins> A bigram that's typed with the same finger. *E.g. `DE` on Qwerty*
 
