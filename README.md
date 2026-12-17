@@ -5,32 +5,181 @@
 </p>
   
 ```
-  p g c d v  z ' u o j
-q l s t h y  ^ n e a i ?
-  b f w m k  x # , . *
-          \  ␣ /
+  j g c d v  * ' u o y
+q l s t h b  ^ n e a i ?
+  p f w m k  & # , . z
+          \  ␣
 
-\ ^ # * / = Magic Keys
+Magic Keys: \ * ^ & #
 ```
 
-Thistle is a high inroll layout that uses magic to achieve extremely low SFBs, SFSs, and outrolls. It was made by hand with magic and alt-fingering in mind and as such, uses columns that normally wouldn't be viable. Thumb keys are recommended but not strictly necessary.
+**Thistle** is a high-inroll layout powered by AutoHotkey. It achieves extremely low SFBs and SFSs through its use of context-based magic rules. Thumb keys are recommended, though not required. You can try the base layout on [Keyboard Layout Try Out](https://keyboard-layout-try-out.pages.dev/?l0r0=q+w+e+r+t++y+u+i+o+p&l0r1=a+s+d+f+g++h+j+k+l+%3B+%27&l0r2=z+x+c+v+b++n+m+%2C+.+%2F&l1r0=j+g+c+d+v++*+%27+u+o+y&l1r1=l+s+t+h+b++%5E+n+e+a+i+%3F&l1r2=p+f+w+m+k++%26+r+%2C+.+z&z=z).
 
-Note: "Magic" is used as a catch-all term for any context-dependent output.
 
-You can try it [here](https://keyboard-layout-try-out.pages.dev/?l0r0=q+w+e+r+t++y+u+i+o+p&l0r1=a+s+d+f+g++h+j+k+l+%3B+%27&l0r2=z+x+c+v+b++n+m+%2C+.+%2F&l1r0=p+g+c+d+v++z+%27+u+o+j&l1r1=l+s+t+h+y++%5E+n+e+a+i+%3F&l1r2=b+f+w+m+k++x+r+%2C+.&z=z) (without magic). Select your layout (or input your own), then scroll down and click "convert words", then "type words".
+> By default, `Q` outputs `QU`, `\` outputs `R`, and `X` is accessed via a combo.
+>
+> "Magic" is used as a catch-all term for any context-dependent output. The notation `ab → ac` means that typing `ab` will output `ac`.
+
+The name comes from the `LSTH` home keys and is an homage to the [Vylet](https://github.com/MightyAcas/vylet "Vylet") keyboard layout.
 
 ## Table of Contents
 - [Glossary](glossary.md)
-- [Stats](#stats)
 - [Design](#design)
   - [Left Half](#left-half)
-    - [Combos](#combos)
   - [Right Half](#right-half)
-  - [Magic](#magic)
-    - [Rules](#rules)
-- [Tools Used](#tools-used)
+  - [Combos](#combos)
+- [Magic](#magic)
+  - [Overview](#overview)
+  - [Rules](#rules)
+- [Stats](#stats)
+- [Acknowledgements](#acknowledgements)
 
 ---
+
+## Design
+
+### *<ins>Left Half</ins>*
+- The `LSTH` home keys maximize inrolls, especially with `L` on the pinky, as it pairs with almost every letter
+- The `PGFCW` arrangement optimizes for SFSs and ensures that there are keys available for magic rolls (e.g., `pw → pl`, `gc → gl`)
+- `M` doubles as a repeat key for this half
+- The `VBK` column keeps lateral stretches low
+- `D` on the top row allows for easy alt-fingering of the other index keys before or after it
+- `J` and `Q` minimize pinky movement
+- `\` magic reduces SFSs and redirects (e.g., `bla\e → blame`, `gh\ → ght`)
+
+### *<ins>Right Half</ins>*
+- The `UE, OA, I` vowel block is used for the `ou` and `ae → ai` inrolls
+- `N` and `#` magic maximize rolling, as they both heavily pair with the vowels (e.g., `in`, `a# → ar`)
+- The `*^&'` index keys minimize SFBs and outrolls (e.g., `i* → iz`, `a^ → ay`, `e&p → emp`, `u' → ue`)
+- `Y` frees up a spot for a low-usage letter on the left pinky, with minimal drawbacks to the right hand
+- `,.?` nearly retain their QWERTY positions, only moving `?` to keep the majority of pinky movement on two rows
+- `Z` doubles as a low-usage magic key (e.g., `sz → sy`)
+- `Space` on the right thumb limits same-hand spacegrams despite creating a 40/60 workload split
+
+### *<ins>Combos</ins>*
+- `Q` + `\` → `Q`, bypassing the default `QU` output
+- `J` + `\` → `J`, bypassing the magic timeout window
+- `L` + `\` → `N`, avoiding `N → vowel` outrolls
+- `W` + `\` → `Z`, avoiding `Z → vowel` 3rolls
+- `H` + `\` → `X`, covering standalone `X`s not handled by magic
+
+## Magic
+
+### *<ins>Overview</ins>*
+- All outputs are 1:1 to stay close to normal typing
+- An input buffer stores every character and gets cleared when pressing `Space` or `Escape`
+- Each rule is context-dependent, so a single key can produce different letters even after the same preceding key (e.g., `te# → tea`, while `afte# → after`)
+- Multiple rules can be chained back-to-back to improve comfort (e.g., `e#lhy → early`)
+
+### *<ins>Rules</ins>*
+- Potential collisions are checked using the [Merriam-Webster Word Finder](https://www.merriam-webster.com/wordfinder) (e.g., `bef → bev`: `before` vs `beverage`)
+- Index keys are favored for their low conflict rates, while the left thumb acts as a fallback when they do occur
+- SFB and SFS rules on the left half roughly follow a predictable row-based pattern:
+
+  | Prior Row | `H` Output | `B` Output | `\` Output | Example |
+  | :---: | :---: | :---: | :---: | :---: |
+  | Top | Home | Bottom | `B` | `g_h → g_s`, `g_b → g_f`, `g_\ → g_b` |
+  | Home | Top | Bottom | `B` | `s_h → s_g`, `s_b → s_f`, `s_\ → s_b` |
+  | Bottom | Home | Top | `B` | `f_h → f_s`, `f_b → f_g`, `f_\ → f_b` |
+
+<details>
+<summary><strong>General</strong></summary>
+
+| | Default | Context | Output | Example |
+| :---: | :---: | :---: | :---: | :---: |
+| `Q` | `QU` | - | - | - |
+| `J` | `J` | Vowel<br>`\` used | `X`<br>`B` | `tejt` → `text`<br>`g\aj` → `grab`
+| `P` | `P` | Vowel roll | `N` | `ruip` → `ruin`
+| `M` | `M` | Consonant | `repeat` | `ofm` → `off`
+| `\` | `R` | Vowel and left pinky used | `X` | `rela\` → `relax`
+| `*` | `X` | Vowel<br>Vowel at word end | `Z`<br>Punctuation SFB fix | `qui*` → `quiz`<br>`i*` → `i?`
+| `^` | One-Shot `Shift` | `E` at/near word start<br>`AIU`<br>`AE` or consonant at word end | `X` / `R`<br>`X`<br>`Y` | `e^` → `ex`/`te^m` → `term`<br>`fi^` → `fix`<br>`wa^` → `way`/`happ^` → `happy`
+| `&` | `Escape` | Vowel | `M` | `e&` → `em`
+| `N` | `N` | Consonant at word start<br>Consonant | `Y`<br>`repeat` | `tnpe` → `type`<br>`litnle` → `little`
+| `#` | `Backspace` | `E` at/near word start<br>Vowel<br>Word end | `A`<br>`R`<br>`S` | `e#t → eat` / `be#ch → beach`<br>`a#` → `ar`<br>`word#` → `words`
+| `Y` | `Y` | Consonant | `E` | `kyep` → `keep`
+| `Z` | `Z` | Consonant | `Y` | `sznc` → `sync`
+| `?` | `?` | When shifted | `/` | -
+</details>
+
+<details>
+<summary><strong>SFB</strong></summary>
+
+Exceptions to the aforementioned prior-row pattern:
+
+- Same-key bigrams
+- Base bigram conflicts
+- Higher-priority rule overrides
+- Index context keys
+
+```
+┌─────────┬─────────┬─────────┬─────────┬─────────┬─────────┬─────────┬─────────┬─────────┬─────────┐
+│         │         │         │         │         │         │         │         │         │         │
+│         │ g# → gs │ cd → ct │ dg → dv │         │         │         │ u' → ue │ oi → oa │ y' → yi │
+│         │ gb → gf │ cb → cw │ db → dd │ v\ → vv │ *\ → *z │         │ u* → u, │ o* → o. │ y* → yz │
+│         │ gm → gg │ cm → cc │         │         │         │         │ u# → uu │ o^ → oo │ y* → y? │
+│         │         │         │         │         │         │         │         │         │         │
+├─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┐
+│         │         │         │         │         │         │         │         │         │         │ ?n → ?! │
+│ lh → lp │ sh → sg │ t^ → tc │ h\ → hd │ b\ → bv │         │ nl → n' │ e' → eu │ a' → ao │ i* → iz │ ?h → ?? │
+│ l\ → lq │ sb → sf │ tb → tw │ h\ → hm │ bn → bb │         │ nj → nr │ e* → e, │ a* → a. │ i* → i? │         │
+│ lm → ll │ sm → ss │ tm → tt │ h\ → hv │         │         │ n\ → nn │ ez → ee │ az → aa │ i^ → ii │ !n → !? │
+│         │         │         │ h\ → hb │         │         │         │         │         │         │ !h → !! │
+├─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┘
+│         │         │         │         │         │         │         │         │         │         │
+│ pw → pl │ f# → fs │ wh → wt │ m\ → mh │         │         │ #j → #n │         │         │         │
+│ pm → pp │ fb → fg │ wb → wc │ m\ → mv │ k\ → kk │ &h → &n │ #\ → #r │         │ .h → .. │ z# → zi │
+│         │ fm → ff │         │         │         │         │         │         │         │         │
+│         │         │         │         │         │         │         │         │         │         │
+└─────────┴─────────┴─────────┴─────────┴─────────┴─────────┴─────────┴─────────┴─────────┴─────────┘
+```
+</details>
+
+<details>
+<summary><strong>SFS</strong></summary>
+
+```
+            ┌───────────┬───────────┬───────────┬───────────┬───────────┐
+            │ j_h → j_l │ g_h → g_s │ c_h → c_t │           │           │
+            │ j_b → j_p │ g_b → g_f │ c_b → c_w │ d_\ → d_b │ v_\ → v_b │
+            │ j_\ → j_b │ g_\ → g_b │ c_\ → c_b │           │           │
+┌───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ q_h → q_l │ l_h → l_p │ s_h → s_g │ t_h → t_c │ h_j → h_v │ b_j → b_v │
+│ q_m → q_p │ l_\ → l_q │ s_b → s_f │ t_b → t_w │ h_w → h_k │ b_p → b_k │
+│           │           │ s_\ → s_b │ t_\ → t_b │ h_\ → h_b │           │
+└───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+            │ p_h → p_l │ f_h → f_s │ w_h → w_t │ m_j → m_v │           │
+            │ p_b → p_j │ f_b → f_g │ w_b → w_c │ m_w → m_k │ k_\ → k_b │
+            │p_\ → p_b/q│ f_\ → f_b │ w_\ → w_b │ m_\ → m_b │           │
+            └───────────┴───────────┴───────────┴───────────┴───────────┘
+```
+</details>
+
+<details>
+<summary><strong>Other</strong></summary>
+
+```
+┌─────────┬─────────┬─────────┬─────────┬─────────┬─────────┬─────────┬─────────┬─────────┬─────────┐
+│         │         │         │         │         │         │         │         │         │         │
+│         │ gc → gl │ cg → cq │         │         │         │         │ u^ → ua │ o\ → oz │ yn → ye │
+│         │ gh → gs │ cb → ck │ dc → dw │         │         │         │ u\ → uy │ o* → oy │ y# → ya │
+│         │ gb → gn │ c# → ck │         │         │         │         │         │ o' → oi │ yl → y' │
+│         │ g\ → gm │         │         │         │         │         │         │ oy → o' │         │
+├─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┐
+│         │ sl → sq │         │         │         │         │         │         │         │         │         │
+│ ld → lr │ sd → sn │         │         │         │         │         │ eh → er │ ae → ai │         │ ?# → ?" │
+│ l\ → lm │ sb → sp │ t\ → tm │         │ bg → bn │         │         │ e\ → ey │ ai → ae │ i^ → i' │ !# → !" │
+│ l# → lk │ s\ → sm │         │         │         │         │         │         │         │         │         │
+│         │ s\ → sl │         │         │         │         │         │         │         │         │         │
+├─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┼─────────┘
+│         │         │         │         │         │         │         │         │         │         │
+│ pb → pn │         │ wm → wh │         │         │         │         │ ,# → ui │         │         │
+│ p\ → pm │ fw → fl │ wm → wl │ m\ → ml │ kp → kn │         │         │ ,# → ," │ .# → ." │         │
+│         │         │ w# → wk │         │         │         │         │         │         │         │
+│         │         │         │         │         │         │         │         │         │         │
+└─────────┴─────────┴─────────┴─────────┴─────────┴─────────┴─────────┴─────────┴─────────┴─────────┘
+```
+</details>
 
 <details>
   <summary><h2>Stats</h2></summary>
@@ -38,117 +187,32 @@ Without repeat or magic
 
 [Layout Playground](https://oxey.dev/playground "Layout Playground"):
 
-<img src="https://github.com/Brooklyn-Style/Thistle/blob/main/images/stats 2.jpg" width="70%">
+<img src="https://github.com/Brooklyn-Style/Thistle/blob/main/images/layoutplaygroundjpg" width="70%">
 
-[Cyanophage](https://cyanophage.github.io/playground.html?layout=pgcdv%27ruoj-lsthyxneai%2Fbfwmkz%3B%2C.%3D%5C*q&mode=ergo&lan=english&thumb=l "View on Cyanophage"):
+[Cyanophage](https://cyanophage.github.io/playground.html?layout=jgcdv%3D%27uoy-lsthbxneai%2Fpfwmk%3Br%2C.z%5C*q&mode=ergo&lan=english&thumb=l "View on Cyanophage"):
 
-<img src="https://github.com/Brooklyn-Style/Thistle/blob/main/images/stats.jpg" width="80%">
-
-[KeySolve](https://va1orance.github.io/keysolve-web/ "Keysolve"):
-
-<img src="https://github.com/Brooklyn-Style/Thistle/blob/main/images/keysolve.jpg" width="100%">
+<img src="https://github.com/Brooklyn-Style/Thistle/blob/main/images/cyanophage.jpg" width="80%">
 
 </details>
 
 ---
 
-## Design
+## Acknowledgements
 
-### *<ins>Left Half*
-- The `LSTH` home keys setup promotes inrolls.
-  - `L` on the pinky minimizes scissors, as it pairs with every letter.
-  - `H` on the index makes for a good magic key due to its location and low amount of conflicts.
-- `P`, `G`, `C`, `B`, `F`, and `W` on non-index fingers ensure that their common bigrams are inrolls, either by default or with magic. E.g. `CD` outputs `CL`.
-- `V`, `Y`, and `K` on the inner index column keep lateral stretches low.
-- `D` on the top index allows for easy alt-fingering of `M`, `V`, `Y`, or `K` before or after it.
-- `M` on the bottom index makes for a good second magic key for the same reasons as `H`.
-- `Q` on this side avoids the long one-handed rolls that would come from placing it on the other. It outputs `QU` instead of just `Q` since it's almost always followed by `U`.
-- `\ Magic` outputs `R` by default and is used to avoid SFBs, SFSs, and redirects.
+### *<ins>Inspirations</ins>*
+- [Saiga](https://github.com/RusDoomer/saiga "Saiga") for the general layout structure
+- [Hands Down](https://sites.google.com/alanreiser.com/handsdown/home/hands-down-neu "Hands Down") for showing that any key can be a magic key
+- [Afterburner](https://blog.simn.me/posts/2025/afterburner/ "Afterburner") for SFS magic
 
-#### Combos
-- `L` + `\ Magic` = `N`
-- `S` + `\ Magic` = `J`
-- `T` + `\ Magic` = `Z`
-- `G` + `C` = `QU`
-
-### *<ins>Right Half*
-- The `EU, AO, I` vowel block is used for the `OU` inroll and low pinky use.
-- `'` on the top index makes `OU'` a 3roll and keeps this position's usage relatively low.
-- `N` and `# Magic` maximize rolling.
-  - `# Magic` outputs `backspace` by default, `R` after vowels, `repeat` after consonants, and `S` at the end of words for plurals. Placing it on the bottom row avoids scissors.
-- `J` and `* Magic` on the pinky boost inrolls.
-  - `* Magic` outputs `N` by default and `E` after consonants.
-- `^ Magic` outputs a one-shot `shift` by default, `M` after vowels, `Y` at the end of words, and reduces movement otherwise.
-- `X` and `Z` on the inner index column keep lateral stretches low.
-- `,` and `.` coincidentally retain their QWERTY locations.
-- `?` outputs `/` when shifted.
-- `Space` on this side *feels* better for hand balance even though it results in a 40-60 split.
-- `/ Magic` outputs `escape` by default and is used as a last resort to deal with SFBs, SFSs, and outrolls, as it creates SFSs with `space`.
-
-### *<ins>Magic*
-- The outputs are almost always 1:1 to retain the feel of normal typing. The only exception is for `Q`, where `QU` will be sent instead for simplicity.
-- The outputs are context dependent. E.g. `te#` → `tea`, while `afte#` → `after`
-- Multiple magic keys can be chained together for greater usability. E.g. "earthquake" would be typed as `e#lth\ahe`.
-- Most of the consonants have magic functions to increase same row rolls and decrease movement. E.g. "function" would be typed as `funwmio\` and "probably" would be `p\o^/h\j`.
-
-### Rules
-
-There are tons of word-specific rules so only the general ones are listed below.
-
-- `\ Magic` outputs `R` by default.
-- `^ Magic` outputs `shift` by default, `M` after vowels, and `Y` at the end of words.
-- `# Magic` outputs `backspace` by default, `R` after vowels, `repeat` after consonants, and `S` at the end of words.
-- `* Magic` outputs `N` by default and `E` after consonants.
-- `/ Magic` outputs `escape` by default.
-
-```
-┌───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┐
-│  pg → ps  │  gc → gs  │  cg → cqu │  dv → dk  │           │           │           │           │           │           │
-│  pc → pt  │  gd → gl  │  cd → ct  │  dy → dw  │           │           │           │           │           │           │
-│  pd → pl  │  gm → gf  │  cd → cl  │  dk → dy  │           │  uz → u,  │           │  uh → ur  │  oh → or  │           │
-│  pm → pb  │  gy → gn  │  cm → cw  │           │           │  ez → e,  │           │  u\ → uh  │  o\ → oh  │  \j → rh  │
-│  py → pn  │  g\ → gm  │  cm → ck  │    d\     │           │  oz → o.  │  ¶' → ¶"  │  u' → um  │  o' → om  │  jn → ji  │
-│  p\ → pm  │  g# → gs  │  cv → cqu │     ↓     │           │  az → a.  │           │  ux → ua  │  ox → oi  │  ₡j → ₡y  │
-│           │           │           │ [d] hmvyk │           │  jz → j?  │           │  u^ → ue  │  o# → or  │           │
-│ p_h → p_l │ g_h → g_s │ c_h → c_t │           │           │  iz → i?  │           │  u# → ur  │ _oe → _oa │           │
-│ p_m → p_b │ g_m → g_f │ c_m → c_w │           │           │           │           │           │           │           │
-│ p_y → p_m │ g_y → g_m │ c_y → c_m │           │           │           │           │           │           │           │
-│ p_\ → p_y │ g_\ → g_y │ c_\ → c_y │           │           │           │           │           │           │           │
-├───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│  lh → lp  │  sl → squ │  th → tw  │           │           │           │           │  eb → ex  │           │           │
-│  lm → lb  │  sd → sp  │ _tm → _tw │           │           │           │           │  eh → er  │  ah → ar  │           │
-│  l\ → lm  │  sh → sg  │  tm → tt  │  ¶h → ¶@  │           │           │           │  e\ → eh  │  a\ → ah  │  ih → ir  │
-│  l\ → lq  │  sm → sf  │  t\ → tc  │           │           │           │  nh → nx  │  e^ → em  │  a^ → am  │  i\ → ih  │
-│           │  sy → sn  │  tn → tc  │    h\     │  ₡y → ₡@  │  ₡^ → ₡y  │  nm → nz  │  ex → er  │  ax → ao  │  i^ → im  │
-│           │  s\ → sl  │           │     ↓     │           │           │  ₡n → ₡y  │  ez → eu  │  a# → ar  │  ix → i'  │
-│           │           │           │ [h] dmvy  │           │           │           │ _e' → _ei │  a# → ao  │  ix → ij  │
-│ l_h → l_p │ s_h → s_g │ t_h → t_c │           │           │           │           │  e# → ea  │  ae → ai  │  i# → ir  │
-│ l_m → l_b │ s_m → s_f │ t_m → t_w │           │           │           │           │  e# → er  │  a' → _ao │           │
-│ l_y → l_m │ s_y → s_m │ t_y → t_m │           │           │           │           │  e/ → eu  │           │           │
-│ l_y → l_y │ s_\ → s_y │ t_\ → t_y │           │           │           │           │           │           │           │
-├───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤───────────│
-│  bh → bb  │  fw → ft  │  wh → wt  │           │           │           │           │           │           │           │
-│  bm → bl  │  fh → ff  │  wh → wk  │  #m → #n  │           │           │  #\ → #n  │           │           │           │
-│  by → bp  │  fm → fl  │  wm → wc  │           │           │           │  ₡# → ₡@  │           │           │           │
-│  b\ → bm  │  fy → fg  │  wm → wh  │           │           │           │  ₡# → ₡s  │ _*u → _nu │ _*. → _no │           │
-│  bn → by  │  f# → fs  │           │    m\     │  kj → kn  │           │ ₡,# → ₡ui │  ₡, → ₡u  │ ₡*. → ₡eo │  _* → _n  │
-│           │           │           │     ↓     │           │           │₡.e# → ₡oar│₡*., → ₡eou│  ₡. → ₡o  │  ₡* → ₡e  │
-│           │           │           │  [m] hvy  │           │           │₡.,# → ₡oin│ ₡*, → ₡ei │ ₡.e → ₡oa │           │
-│ b_h → b_p │ f_h → f_g │ w_h → w_c │           │           │           │ _*# → _ni │ ₡., → ₡oi │           │           │
-│ b_m → b_l │ f_m → f_s │ w_m → w_t │           │           │           │ ₡*# → ₡ex │           │           │           │
-│ b_y → b_m │ f_y → f_m │ w_y → w_m │           │           │           │  ¶' → ¶"  │           │           │           │
-│ b_y → b_y │ f_\ → f_y │ w_\ → w_y │           │           │           │           │           │           │           │
-└───────────┴───────────┴───────────┴───────────┴───────────┴───────────┴───────────┴───────────┴───────────┴───────────┘
-                                     p g c d v  z ' u o j     @ = Repeat
-                                   q l s t h y  ^ n e a i ?   ₡ = Any Consonant
-                                     b f w m k  x # , . *     ¶ = Any Punctuation Mark
-                                             \  ␣ /
-```
-</details>
+### *<ins>Tools</ins>*
+- The [Keyboard Layouts Google Doc](https://docs.google.com/document/d/1W0jhfqJI2ueJ2FNseR4YAFpNfsUM-_FlREHbpNGmC2o "Keyboard Layouts Google Doc") for design knowledge
+- The [Layout Playground](https://oxey.dev/playground/index.html "Layout Playground") analyzer for drag and drop letter swaps and their resulting stats
+- [Cyanophage's](https://cyanophage.github.io "Cyanophage Analyzer") analyzer for more stats
 
 <details>
- <summary><h3>Thistle went through a number of revisions which you can see here:</h3></summary>
-The changes are highlighted on the right
+ <summary><strong>Past Iterations</strong></summary>
+
+Changes are highlighted on the right
 
 ```
   j o u r ~  k d l f b
@@ -201,12 +265,28 @@ q l s t h y  x n e a i ?          [mirrored]
 q l s t h y  x n e a i ?   ~ ~ ~ ~ ~ ~  ~ ~ ~ ~ ~ ~
   b f w m k  z # , . *       ~ ~ ~ ~ ~  ~ # ~ ~ ~
 ```
+
+```
+  p g c d v  ' z u o j       ~ ~ ~ ~ ~  ~ z ~ ~ ~
+q l s t h y  ^ n e a i ?   ~ ~ ~ ~ ~ ~  ^ ~ ~ ~ ~ ~
+  b f w m k  x # , . *       ~ ~ ~ ~ ~  x ~ ~ ~ ~
+```
+
+```
+  p g c d v  z ' u o j       ~ ~ ~ ~ ~  z ' ~ ~ ~
+q l s t h y  ^ n e a i ?   ~ ~ ~ ~ ~ ~  ~ ~ ~ ~ ~ ~
+  b f w m k  & # , . *       ~ ~ ~ ~ ~  & ~ ~ ~ ~
+```
+
+```
+  j g c d v  z ' u o y       j ~ ~ ~ ~  ~ ~ ~ ~ y
+q l s t h b  ^ n e a i ?   ~ ~ ~ ~ ~ b  ~ ~ ~ ~ ~ ~
+  p f w m k  * # , . x       p ~ ~ ~ ~  * ~ ~ ~ x
+```
+
+```
+  j g c d v  * ' u o y       ~ ~ ~ ~ ~  * ~ ~ ~ ~
+q l s t h b  ^ n e a i ?   ~ ~ ~ ~ ~ ~  ~ ~ ~ ~ ~ ~
+  p f w m k  & # , . z       ~ ~ ~ ~ ~  & ~ ~ ~ z
+```
 </details>
-
----
-
-## Tools Used
-- The [Keyboard Layouts Google Doc](https://docs.google.com/document/d/1W0jhfqJI2ueJ2FNseR4YAFpNfsUM-_FlREHbpNGmC2o "Keyboard Layouts Google Doc") for design knowledge
-- The [Layout Playground](https://oxey.dev/playground/index.html "Layout Playground") analyzer for drag and drop letter swaps and their resulting stats
-- [Cyanophage's](https://cyanophage.github.io "Cyanophage Analyzer") analyzer for more stats
-- Merriam-Webster's [Word Finder](https://www.merriam-webster.com/wordfinder "Merriam-Webster Word Finder") to filter by specific letters to check for conflicts in the magic rules
