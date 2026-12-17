@@ -183,6 +183,7 @@ Exceptions to the aforementioned prior-row pattern:
 
 <details>
   <summary><h2>Stats</h2></summary>
+
 Without repeat or magic
 
 [Layout Playground](https://oxey.dev/playground "Layout Playground"):
