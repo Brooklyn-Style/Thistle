@@ -88,15 +88,15 @@ The name comes from the `LSTH` home keys and is an homage to the [Vylet](https:/
 | | Default | Context | Output | Example |
 | :---: | :---: | :---: | :---: | :---: |
 | `Q` | `QU` | - | - | - |
-| `J` | `J` | Vowel<br>`\` used | `X`<br>`B` | `tejt` → `text`<br>`g\aj` → `grab`
+| `J` | `J` | Vowel <br> `\` used | `X` <br> `B` | `tejt` → `text` <br> `g\aj` → `grab`
 | `P` | `P` | Vowel roll | `N` | `ruip` → `ruin`
 | `M` | `M` | Left half consonant | `repeat` | `ofm` → `off`
 | `\` | `R` | Vowel and left pinky used | `X` | `rela\` → `relax`
-| `*` | `X` | Vowel<br>Vowel at word end | `Z`<br>Punctuation SFB fix | `qui*` → `quiz`<br>`you*` → `you,`
-| `^` | One-Shot `Shift` | `E` at/near word start<br>`AIU`<br>`AE` or consonant at word end | `X` / `R`<br>`X`<br>`Y` | `e^` → `ex`/`te^m` → `term`<br>`fi^` → `fix`<br>`wa^` → `way`/`happ^` → `happy`
+| `*` | `X` | Vowel <br> Vowel at word end | `Z` <br> Punctuation SFB fix | `qui*` → `quiz` <br> `you*` → `you,`
+| `^` | One-Shot `Shift` | `E` at/near word start <br> `AIU` <br> `O` <br> `AE` or consonant at word end | `X` / `R` <br> `X` <br> `Y` | `e^` → `ex`/`te^m` → `term` <br> `fi^` → `fix` <br> `bo^k` → `book` <br> `wa^` → `way`/`happ^` → `happy`
 | `&` | `Escape` | Vowel | `M` | `e&` → `em`
-| `N` | `N` | Consonant at word start<br>Consonant | `Y`<br>`repeat` | `tnpe` → `type`<br>`litnle` → `little`
-| `#` | `Backspace` | `E` at/near word start<br>Vowel<br>Word end | `A`<br>`R`<br>`S` | `e#t → eat` / `be#ch → beach`<br>`a#` → `ar`<br>`word#` → `words`
+| `N` | `N` | Consonant at word start <br> Consonant | `Y` <br> `repeat` | `tnpe` → `type` <br> `litnle` → `little`
+| `#` | `Backspace` | `E` at/near word start <br> Vowel <br> Word end | `A` <br> `R` <br> `S` | `e#t → eat` / `be#ch → beach` <br> `a#` → `ar` <br> `word#` → `words`
 | `Y` | `Y` | Consonant | `E` | `kyep` → `keep`
 | `Z` | `Z` | Consonant | `Y` | `sznc` → `sync`
 | `?` | `?` | When shifted | `/` | -
