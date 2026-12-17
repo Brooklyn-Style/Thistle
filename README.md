@@ -20,7 +20,7 @@ Magic Keys: \ * ^ & #
 >
 > "Magic" is used as a catch-all term for any context-dependent output. The notation `ab → ac` means that typing `ab` will output `ac`.
 
-The name comes from the `LSTH` home keys and is an homage to the [Vylet](https://github.com/MightyAcas/vylet "Vylet") keyboard layout.
+Its name comes from the `LSTH` home keys and is an homage to the [Vylet](https://github.com/MightyAcas/vylet "Vylet") keyboard layout.
 
 ## Table of Contents
 - [Glossary](glossary.md)
