@@ -50,8 +50,8 @@ The name comes from the `LSTH` home keys and is an homage to the [Vylet](https:/
 ### *<ins>Right Half</ins>*
 - The `UE, OA, I` vowel block is used for the `ou` and `ae → ai` inrolls
 - `N` and `#` magic maximize rolling, as they both heavily pair with the vowels (e.g., `in`, `a# → ar`)
-- The `*^&'` index keys minimize SFBs and outrolls (e.g., `i* → iz`, `a^ → ay`, `e&p → emp`, `u' → ue`)
-- `Y` frees up a spot for a low-usage letter on the left pinky, with negligible drawbacks for the right hand
+- The `*^&'` index keys reduce SFBs and outrolls (e.g., `i* → iz`, `a^ → ay`, `e&p → emp`, `u' → ue`)
+- `Y` frees up a spot for a low-usage letter on the left pinky, with minimal drawbacks
 - `,.?` nearly retain their QWERTY positions, only moving `?` to keep the majority of pinky movement on two rows
 - `Z` doubles as a low-usage magic key (e.g., `sz → sy`)
 - `Space` on the right thumb limits same-hand spacegrams, despite creating a 40/60 workload split
