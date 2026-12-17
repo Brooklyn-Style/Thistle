@@ -13,7 +13,7 @@ q l s t h b  ^ n e a i ?
 Magic Keys: \ * ^ & #
 ```
 
-**Thistle** is a high-inroll layout powered by AutoHotkey. It achieves extremely low SFBs and SFSs through its use of context-based magic rules. Thumb keys are recommended, though not required. You can try the base layout on [Keyboard Layout Try Out](https://keyboard-layout-try-out.pages.dev/?l0r0=q+w+e+r+t++y+u+i+o+p&l0r1=a+s+d+f+g++h+j+k+l+%3B+%27&l0r2=z+x+c+v+b++n+m+%2C+.+%2F&l1r0=j+g+c+d+v++*+%27+u+o+y&l1r1=l+s+t+h+b++%5E+n+e+a+i+%3F&l1r2=p+f+w+m+k++%26+r+%2C+.+z&z=z).
+**Thistle** is a high-inroll layout powered by AutoHotkey. It achieves extremely low SFBs and SFSs through its use of context-based magic rules. Thumb keys are recommended, though not required. You can try the base layout on [Keyboard Layout Try Out](https://keyboard-layout-try-out.pages.dev/?l0r0=q+w+e+r+t++y+u+i+o+p&l0r1=a+s+d+f+g++h+j+k+l+%3B+%27&l0r2=z+x+c+v+b++n+m+%2C+.+%2F&l1r0=j+g+c+d+v++*+%27+u+o+y+&l1r1=l+s+t+h+b++x+n+e+a+i+%3F&l1r2=p+f+w+m+k++%26+r+%2C+.+z&z=z).
 
 
 > By default, `Q` outputs `QU`, `\` outputs `R`, and `X` is accessed via a combo.
