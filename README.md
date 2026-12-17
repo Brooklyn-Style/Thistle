@@ -188,7 +188,7 @@ Exceptions to the aforementioned prior-row pattern:
 
 Without repeat or magic
 
-[Layout Playground](https://oxey.dev/playground "Layout Playground"):
+[Layout Playground](https://oxey.dev/playground/index.html "Layout Playground"):
 
 <img src="https://github.com/Brooklyn-Style/Thistle/blob/main/images/Layoutplayground.jpg" width="70%">
 
