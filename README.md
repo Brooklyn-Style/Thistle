@@ -208,6 +208,7 @@ Without repeat or magic
 - The [Keyboard Layouts Google Doc](https://docs.google.com/document/d/1W0jhfqJI2ueJ2FNseR4YAFpNfsUM-_FlREHbpNGmC2o "Keyboard Layouts Google Doc") for design knowledge
 - The [Layout Playground](https://oxey.dev/playground/index.html "Layout Playground") analyzer for drag and drop letter swaps and their resulting stats
 - [Cyanophage's](https://cyanophage.github.io "Cyanophage Analyzer") analyzer for more stats
+- The [KeySolve](https://va1orance.github.io/keysolve-web/ "KeySolve") analyzer for the heatmap
 
 <details>
  <summary><strong>Past Iterations</strong></summary>
