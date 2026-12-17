@@ -92,7 +92,7 @@ The name comes from the `LSTH` home keys and is an homage to the [Vylet](https:/
 | `P` | `P` | Vowel roll | `N` | `ruip` → `ruin`
 | `M` | `M` | Left half consonant | `repeat` | `ofm` → `off`
 | `\` | `R` | Vowel and left pinky used | `X` | `rela\` → `relax`
-| `*` | `X` | Vowel<br>Vowel at word end | `Z`<br>Punctuation SFB fix | `qui*` → `quiz`<br>`i*` → `i?`
+| `*` | `X` | Vowel<br>Vowel at word end | `Z`<br>Punctuation SFB fix | `qui*` → `quiz`<br>`you*` → `you,`
 | `^` | One-Shot `Shift` | `E` at/near word start<br>`AIU`<br>`AE` or consonant at word end | `X` / `R`<br>`X`<br>`Y` | `e^` → `ex`/`te^m` → `term`<br>`fi^` → `fix`<br>`wa^` → `way`/`happ^` → `happy`
 | `&` | `Escape` | Vowel | `M` | `e&` → `em`
 | `N` | `N` | Consonant at word start<br>Consonant | `Y`<br>`repeat` | `tnpe` → `type`<br>`litnle` → `little`
