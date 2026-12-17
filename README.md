@@ -76,11 +76,11 @@ The name comes from the `LSTH` home keys and is an homage to the [Vylet](https:/
 - Index keys are favored for their low conflict rates, while the left thumb acts as a fallback when they do occur
 - SFB and SFS rules on the left half roughly follow a predictable row-based pattern:
 
-  | Prior Row | `H` Output | `B` Output | `\` Output | Example |
-  | :---: | :---: | :---: | :---: | :---: |
-  | Top | Home | Bottom | `B` | `g_h → g_s`, `g_b → g_f`, `g_\ → g_b` |
-  | Home | Top | Bottom | `B` | `s_h → s_g`, `s_b → s_f`, `s_\ → s_b` |
-  | Bottom | Home | Top | `B` | `f_h → f_s`, `f_b → f_g`, `f_\ → f_b` |
+| Prior Row | `H` Output | `B` Output | `\` Output | Example |
+| :---: | :---: | :---: | :---: | :---: |
+| Top | Home | Bottom | `B` | `g_h → g_s`, `g_b → g_f`, `g_\ → g_b` |
+| Home | Top | Bottom | `B` | `s_h → s_g`, `s_b → s_f`, `s_\ → s_b` |
+| Bottom | Home | Top | `B` | `f_h → f_s`, `f_b → f_g`, `f_\ → f_b` |
 
 <details>
 <summary><strong>General</strong></summary>
