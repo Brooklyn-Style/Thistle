@@ -105,6 +105,8 @@ The name comes from the `LSTH` home keys and is an homage to the [Vylet](https:/
 <details>
 <summary><strong>SFB</strong></summary>
 
+<br>
+
 Exceptions to the aforementioned prior-row pattern:
 
 - Same-key bigrams
@@ -188,7 +190,7 @@ Without repeat or magic
 
 [Layout Playground](https://oxey.dev/playground "Layout Playground"):
 
-<img src="https://github.com/Brooklyn-Style/Thistle/blob/main/images/Layoutplayground.jpg" width="70%">
+<img src="https://github.com/Brooklyn-Style/Thistle/blob/main/images/Layoutplaygroundjpg" width="70%">
 
 [Cyanophage](https://cyanophage.github.io/playground.html?layout=jgcdv%3D%27uoy-lsthbxneai%2Fpfwmk%3Br%2C.z%5C*q&mode=ergo&lan=english&thumb=l "View on Cyanophage"):
 
@@ -213,6 +215,8 @@ Without repeat or magic
 
 <details>
  <summary><strong>Past Iterations</strong></summary>
+
+<br>
 
 Changes are highlighted on the right
 
