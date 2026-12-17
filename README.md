@@ -187,7 +187,7 @@ Without repeat or magic
 
 [Layout Playground](https://oxey.dev/playground "Layout Playground"):
 
-<img src="https://github.com/Brooklyn-Style/Thistle/blob/main/images/Layoutplaygroundjpg" width="70%">
+<img src="https://github.com/Brooklyn-Style/Thistle/blob/main/images/Layoutplayground.jpg" width="70%">
 
 [Cyanophage](https://cyanophage.github.io/playground.html?layout=jgcdv%3D%27uoy-lsthbxneai%2Fpfwmk%3Br%2C.z%5C*q&mode=ergo&lan=english&thumb=l "View on Cyanophage"):
 
