@@ -201,7 +201,7 @@ Without repeat or magic
 
 ### *<ins>Inspirations</ins>*
 - [Saiga](https://github.com/RusDoomer/saiga "Saiga") for the general layout structure
-- [Hands Down](https://sites.google.com/alanreiser.com/handsdown/home/hands-down-neu "Hands Down") for showing that any key can be a magic key
+- [Hands Down](https://sites.google.com/alanreiser.com/handsdown/home/hands-down-neu "Hands Down") for using alphas as magic keys
 - [Afterburner](https://blog.simn.me/posts/2025/afterburner/ "Afterburner") for SFS magic
 
 ### *<ins>Tools</ins>*
