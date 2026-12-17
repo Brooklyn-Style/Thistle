@@ -54,7 +54,7 @@ The name comes from the `LSTH` home keys and is an homage to the [Vylet](https:/
 - `Y` frees up a spot for a low-usage letter on the left pinky, with minimal drawbacks to the right hand
 - `,.?` nearly retain their QWERTY positions, only moving `?` to keep the majority of pinky movement on two rows
 - `Z` doubles as a low-usage magic key (e.g., `sz → sy`)
-- `Space` on the right thumb limits same-hand spacegrams despite creating a 40/60 workload split
+- `Space` on the right thumb limits same-hand spacegrams, despite creating a 40/60 workload split
 
 ### *<ins>Combos</ins>*
 - `Q` + `\` → `Q`, bypassing the default `QU` output
