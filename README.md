@@ -90,7 +90,7 @@ The name comes from the `LSTH` home keys and is an homage to the [Vylet](https:/
 | `Q` | `QU` | - | - | - |
 | `J` | `J` | Vowel<br>`\` used | `X`<br>`B` | `tejt` → `text`<br>`g\aj` → `grab`
 | `P` | `P` | Vowel roll | `N` | `ruip` → `ruin`
-| `M` | `M` | Consonant | `repeat` | `ofm` → `off`
+| `M` | `M` | Left-half consonant | `repeat` | `ofm` → `off`
 | `\` | `R` | Vowel and left pinky used | `X` | `rela\` → `relax`
 | `*` | `X` | Vowel<br>Vowel at word end | `Z`<br>Punctuation SFB fix | `qui*` → `quiz`<br>`i*` → `i?`
 | `^` | One-Shot `Shift` | `E` at/near word start<br>`AIU`<br>`AE` or consonant at word end | `X` / `R`<br>`X`<br>`Y` | `e^` → `ex`/`te^m` → `term`<br>`fi^` → `fix`<br>`wa^` → `way`/`happ^` → `happy`
