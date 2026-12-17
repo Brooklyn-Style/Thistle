@@ -188,7 +188,7 @@ Exceptions to the aforementioned prior-row pattern:
 
 Without repeat or magic
 
-[Layout Playground](https://oxey.dev/playground/index.html "Layout Playground"):
+[Layout Playground](https://o-x-e-y.github.io/layouts/playground/index.html "Layout Playground"):
 
 <img src="https://github.com/Brooklyn-Style/Thistle/blob/main/images/Layoutplayground.jpg" width="70%">
 
@@ -209,7 +209,7 @@ Without repeat or magic
 
 ### *<ins>Tools</ins>*
 - The [Keyboard Layouts Google Doc](https://docs.google.com/document/d/1W0jhfqJI2ueJ2FNseR4YAFpNfsUM-_FlREHbpNGmC2o "Keyboard Layouts Google Doc") for design knowledge
-- The [Layout Playground](https://oxey.dev/playground/index.html "Layout Playground") analyzer for drag and drop letter swaps and their resulting stats
+- The [Layout Playground](https://o-x-e-y.github.io/layouts/playground/index.html "Layout Playground") analyzer for drag and drop letter swaps and their resulting stats
 - [Cyanophage's](https://cyanophage.github.io "Cyanophage Analyzer") analyzer for more stats
 - The [KeySolve](https://va1orance.github.io/keysolve-web/ "KeySolve") analyzer for the heatmap
 
