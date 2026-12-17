@@ -66,7 +66,7 @@ The name comes from the `LSTH` home keys and is an homage to the [Vylet](https:/
 ## Magic
 
 ### *<ins>Overview</ins>*
-- All outputs are 1:1 to stay close to normal typing
+- All outputs are 1:1 to stay closer to normal typing
 - An input buffer stores every character and gets cleared when pressing `Space` or `Escape`
 - Each rule is context-dependent, so a single key can produce different letters even after the same preceding key (e.g., `te# → tea`, while `afte# → after`)
 - Multiple rules can be chained back-to-back to improve comfort (e.g., `e#lhy → early`)
