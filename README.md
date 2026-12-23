@@ -87,7 +87,7 @@ Its name comes from the `LSTH` home keys and is an homage to the [Vylet](https:/
 
 | | Default | Context | Output | Example |
 | :---: | :---: | :---: | :---: | :---: |
-| `Q` | `QU` | - | - | - |
+| `Q` | `QU` |  |  |  |
 | `J` | `J` | Vowel <br> `\` used | `X` <br> `B` | `tejt` → `text` <br> `g\aj` → `grab`
 | `P` | `P` | Vowel roll | `N` | `ruip` → `ruin`
 | `M` | `M` | Left half consonant | `repeat` | `ofm` → `off`
@@ -99,7 +99,7 @@ Its name comes from the `LSTH` home keys and is an homage to the [Vylet](https:/
 | `#` | `Backspace` | `E` at/near word start <br> Vowel <br> Word end | `A` <br> `R` <br> `S` | `e#t → eat` / `be#ch → beach` <br> `a#` → `ar` <br> `word#` → `words`
 | `Y` | `Y` | Consonant | `E` | `kyep` → `keep`
 | `Z` | `Z` | Consonant | `Y` | `sznc` → `sync`
-| `?` | `?` | When shifted | `/` | -
+| `?` | `?` | When shifted | `/` |
 </details>
 
 <details>
